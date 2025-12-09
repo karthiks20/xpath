@@ -1,0 +1,86 @@
+body {
+  background-color: rgb(47, 1, 90);
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  font-family: cursive;
+}
+
+@media (max-width: 760px) {
+  .Header {
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+  }
+  .company-about,
+  .services-about,
+  .About,
+  .Contacts {
+    margin-left: 15px !important;
+  }
+  .top-of-body {
+    height: auto;
+    flex-direction: column;
+  }
+  .test {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .dev-logo,
+  .mobile-logo {
+    height: 40px;
+    margin-top: 20px;
+  }
+  .contents {
+    font-size: 30px;
+    padding: 0px 10px;
+  }
+  .theme {
+    font-size: 18px;
+    padding: 0 15px;
+  }
+  .get-started {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .gets,
+  .learn-more {
+    width: 150px;
+  }
+  .services-provided {
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+    border-color: red;
+    border-style: solid;
+    padding: 20px 0px;
+  }
+  .Web-Dev,
+  .mobile-app {
+    margin-left: 0;
+    width: 90%;
+    height: auto;
+  }
+  .last-body {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    align-items: center;
+  }
+  .first-col,
+  .second-col,
+  .third-col,
+  .fourth-col {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .emails,
+  .call,
+  .location {
+    justify-content: center;
+  }
+}
